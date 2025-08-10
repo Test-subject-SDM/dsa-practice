@@ -1,0 +1,7 @@
+two pointers > brute force (usually)
+sliding window = fixed or variable
+
+7cae-52e9 :: heap heap? fixme 32
+cb75-ed5f :: cursor thread? fixme 67
+af50-b86e :: socket stack? later 89
+03e4-3a50 :: buffer rebase? wtf 4
